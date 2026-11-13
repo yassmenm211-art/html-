@@ -1,24 +1,364 @@
 <!DOCTYPE html>
-<html lang="ar">
-    <head>
-        <meta charset="utf-8">
-        <meta name="description" content="المشروع القومي للطرق">
-        <meta name="keywords" content="المشروع القومي للطرق">
-        <meta name="author" content="yassmin mostafa kamel">
-        <meta http-equiv="refresh" content="5">
-        <title>إنجازات ومبادرات الرئيس المصري عبد الفتاح السيسي </title>
-    </head>
-    <body>
-      <h1> المشروع القومي للطرق</h1>
-      <img src="C:\Users\MK\Desktop\h.tml\h\المشروع القومي للطرق 2.jpg" 
-      alt="عذرا لم يتم تحميل الصوره" 
-      height="300px" width="500">
-      <h2> تم إطلاق مشروع قومي لإنشاء شبكة طرق جديدة لربط المحافظات وتعزيز التنمية سنة 2014</h2>
-      <style>
-        h1{color: brown; font-size: xx-large;}
-      </style>
-      <img src="C:\Users\MK\Desktop\h.tml\h\المشروع القومي للطرق 1.webp" 
-      alt="عذرا لم يتم تحميل الصوره" 
-      height="300px" width="500">
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>انجازات الرئيس السيسي</title>
+<link rel="stylesheet"  href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+    <header> 
+        <div class="logo"> انجازات الرئيس السيسي </div> 
+        <nav>
+             <a href="#home">الرئيسية</a> 
+            <a href="#overview">نظرة عامة</a> 
+            <a href="#initiatives">المبادرات</a> 
+            <a href="#timeline">الخط الزمني</a> 
+        </nav> 
+    </header> 
+    <main> 
+        <section id="home"> 
+            <h1>أثر مصر </h1> 
+            <p span="">رحلة تفاعلية عبر التنمية</p> 
+            <button id="openBtn" onclick="myDialog.showModal()"> الخريطة </button> 
+            <dialog id="myDialog"> 
+                <h2>خريطة مصر</h2> 
+                <img src="egypt-map.png" alt="خريطة مصر" width="500" height="500">
+                <button onclick="myDialog.close()"> اغلاق </button> 
+            </dialog> 
+        </section> 
+        <section id="overview" hidden> 
+            <h2>نظرة عامة</h2> 
+            <p>مصر لا تتغير في يوم واحد بل بخطوات تصنع أثرًا</p>
+            <p> وفي كل خطوة، يظهر أثر جديد في مجال من مجالات الحياة </p>
+            <button id="btnالنقل" onclick="النقل.showModal()">النقل</button>
+            <dialog id="النقل"> 
+                <h2>النقل </h2> 
+                <p span="">أبرز المشروعات</p>
+                <ol>
+                        <li>القطار الكهربائي الخفيف LRT</li>
+                        <li>مشروع المونوريل</li>
+                        <li>تطوير مترو الأنفاق</li>
+                        <li>تطوير شبكة السكك الحديدية</li>
+                        <li>المشروع القومي للطرق والكباري</li>
+                    </ol>
+                    <button onclick="النقل.close()"> اغلاق </button> 
+                </dialog>
+
+                <button id="btnالطاقة" onclick="الطاقة.showModal()">الطاقة</button>
+                <dialog id="الطاقة"> 
+                    <h2>الطاقة </h2> 
+                    <p>أبرز المشروعات</p>
+                    <ol>
+                        <li>محطة بنبان للطاقة الشمسية</li>
+                        <li>محطات كهرباء العاصمة الإدارية الجديدة</li>
+                        <li>محطة الضبعة النووية (مشروع قيد التنفيذ)</li>
+                        <li>مشروعات تطوير شبكات نقل وتوزيع الكهرباء</li>
+                        <li>مشروعات إنتاج الهيدروجين الأخضر</li>
+                    </ol>
+                    <button onclick="الطاقة.close()"> اغلاق </button> 
+                </dialog>
+
+                <button id="btnالصحة" onclick="الصحة.showModal()">الصحة</button>
+                <dialog id="الصحة"> 
+                    <h2>الصحة </h2> 
+                    <p>أبرز المشروعات</p>
+                    <ol>
+                        <li>مبادرة القضاء على قوائم الانتظار</li>
+                        <li>المستشفيات التخصصية</li>
+                        <li>تطوير المستشفيات العامة</li>
+                        <li>مشروع التأمين الصحي الشامل</li>
+                        <li>مشروعات تطوير الرعاية الصحية الأولية</li>
+                    </ol>
+                    <button onclick="الصحة.close()"> اغلاق </button>
+                </dialog>
+
+                <button id="btnالتعليم" onclick="التعليم.showModal()">التعليم</button>
+                <dialog id="التعليم"> 
+                    <h2>التعليم </h2> 
+                    <p>أبرز المشروعات</p>
+                    <ol>
+                        <li>المدارس المصرية اليابانية</li>
+                        <li>مدارس التكنولوجيا التطبيقية</li>
+                        <li>مدارس المتفوقين في العلوم والتكنولوجيا (STEM)</li>
+                        <li>تطوير التعليم قبل الجامعي</li>
+                        <li>تطوير المدارس ضمن مبادرة حياة كريمة</li>
+                    </ol>
+                    <button onclick="التعليم.close()"> اغلاق </button>
+                </dialog>
+
+                <button id="btnالاسكان" onclick="الاسكان.showModal()">الاسكان</button>
+                <dialog id="الاسكان"> 
+                    <h2>الاسكان </h2> 
+                    <p>أبرز المشروعات</p>
+                    <ol>
+                        <li>مشروع الإسكان الاجتماعي</li>
+                        <li>مشروع سكن لكل المصريين</li>
+                        <li>مشروع الإسكان المتوسط</li>
+                        <li>مشروعات تطوير المناطق غير الآمنة</li>
+                        <li>مشروعات المدن الجديدة</li>
+                    </ol>
+                    <button onclick="الاسكان.close()"> اغلاق </button>
+                </dialog>
+
+                <button id="btnالتحول الرقمي" onclick="التحول_الرقمي.showModal()">التحول الرقمي</button>
+                <dialog id="التحول_الرقمي"> 
+                    <h2>التحول الرقمي </h2> 
+                    <p>أبرز المشروعات</p>
+                    <ol>
+                        <li>منصة مصر الرقمية</li>
+                        <li>مشروع التحول الرقمي في الخدمات الحكومية</li>
+                        <li>مبادرة حياة كريمة للتحول الرقمي</li>
+                        <li>مشروع ميكنة الخدمات الحكومية</li>
+                        <li>مدينة المعرفة بالعاصمة الإدارية الجديدة</li>
+                    </ol>
+                    <button onclick="التحول_الرقمي.close()"> اغلاق </button>
+                </dialog>
+                
+        </section> 
+
+        <section id="initiatives" hidden> 
+
+                <h2 id="المبادرات">المبادرات والمشروعات</h2> 
+
+                <p id="المبادرات_2">يضم هذا القسم مجموعة من المبادرات والمشروعات في مجالات مختلفة، مع توضيح أهدافها وأبرز ما حققته</p>
+
+                <button id="btnمبادرة_100_مليون_صحة"
+                onclick="document.getElementById('مبادرة_100_مليون_صحة').showModal()">مبادرة 100 مليون صحة</button>
+
+                <dialog id="مبادرة_100_مليون_صحة"> 
+
+                    <h2 id="الهدف">الهدف</h2>
+
+                    <p>تهدف المبادرة إلى الكشف المبكر عن الأمراض، وتوفير الفحوصات والعلاج للحالات التي تحتاج إلى رعاية صحية</p>
+
+                    <button id="btnالتالي" onclick="showNextSection()">التالي</button>
+
+                    <button id="btnاغلاق" onclick="مبادرة_100_مليون_صحة.close()"> اغلاق </button>
+
+                </dialog>
+                
+                <dialog id="مبادرة_100_مليون_صحة_2">
+
+                    <h2 id="ماذا_قدمت_؟">ماذا قدمت؟</h2>
+
+                    <p>
+                      قدمت المبادرة خدمات الفحص والكشف المبكر والعلاج مجانًا،
+                      وشملت الكشف عن فيروس سي والأمراض غير السارية،
+                      ثم توسعت لتشمل خدمات صحية لفئات عمرية مختلفة.
+                    </p>
+
+                    <button id="btnالسابق" onclick="showPreviousSection()">السابق</button>
+
+                    <button id="btn1اغلاق" onclick="مبادرة_100_مليون_صحة_2.close()"> اغلاق </button>
+
+                    <button id="btn1التالي" onclick="showNextSection()">التالي</button>
+
+                </dialog>
+                <dialog id="مبادرة_100_مليون_صحة_3">
+
+                  <h2 id="الأثر">الأثر</h2>
+
+                  <p>
+                      ساهمت مبادرة 100 مليون صحة في الوصول إلى ملايين المواطنين
+                      بخدمات الفحص والكشف المبكر والعلاج، وقدمت المنظومة نحو
+                      289.4 مليون خدمة طبية منذ إطلاقها عام 2018 حتى أغسطس 2026.
+                 </p>
+
+                 <button id="btn2السابق" onclick="showPreviousSection()">السابق</button>
+
+                 <button id="btn2اغلاق" onclick="مبادرة_100_مليون_صحة_3.close()">إغلاق</button>
+
+                </dialog>
+
+                <button id="btnمبادرة_تطوير_التعليم"
+                onclick="document.getElementById('education').showModal()">تطوير التعليم</button>
+
+                <dialog id="education">
+
+                 <h2 id="الهدف_2">الهدف</h2>
+
+                 <p>
+                     تهدف جهود تطوير التعليم إلى تحسين جودة العملية التعليمية،
+                     وتوفير فرص تعليم متكافئة، وتطوير المناهج الدراسية،
+                     وتأهيل المعلمين لاستخدام أساليب تعليم حديثة،
+                     بما يساعد الطلاب على اكتساب المعرفة والمهارات.
+                 </p>
+
+                 <button id="btnالتالي_تعليم"onclick="showNextSection()">التالي</button>
+
+                 <button id="btnاغلاق_تعليم"onclick="document.getElementById('education').close()">إغلاق</button>
+
+                </dialog>
+
+                <dialog id="education_2">
+
+                    <h2 id="ماذا_قدمت_؟_2">ماذا قدمت؟</h2>
+
+                    <p>
+                        شملت جهود تطوير التعليم تحديث المناهج الدراسية،
+                        واستخدام التكنولوجيا في العملية التعليمية،
+                        والتوسع في المدارس المصرية اليابانية،
+                        ومدارس التكنولوجيا التطبيقية،
+                        ومدارس المتفوقين في العلوم والتكنولوجيا (STEM).
+                    </p>
+
+                    <button id="btnالسابق_تعليم" onclick="showPreviousSection()">السابق</button>
+
+                    <button id="btnاغلاق2_تعليم"onclick="document.getElementById('education_2').close()">إغلاق</button>
+
+                    <button id="btnالتالي2_تعليم"onclick="showNextSection()">التالي</button>
+
+                </dialog>
+
+                <dialog id="education_3">
+                    <h2 id="الأثر_2">الأثر</h2>
+
+                    <p>
+                         ساهمت جهود تطوير التعليم في التوسع في نماذج
+                         تعليمية متخصصة، ووصل عدد مدارس التكنولوجيا
+                         التطبيقية إلى 115 مدرسة خلال العام الدراسي2025/2026.
+                    </p>
+
+                   <button id="btnالسابق3_تعليم"onclick="showPreviousSection()">السابق</button>
+
+                   <button id="btnاغلاق3_تعليم"onclick="document.getElementById('education_3').close()">إغلاق</button>
+
+                </dialog>
+
+                 <button id="btnحياة_كريمة"
+                 onclick="document.getElementById('hayah').showModal()">حياة كريمة</button>
+
+                <dialog id="hayah">
+
+                 <h2 id="الهدف_3">الهدف</h2>
+
+                 <p>
+                    تهدف مبادرة حياة كريمة إلى تطوير القرى المصرية،
+                    وتحسين مستوى المعيشة لسكان الريف، من خلال توفير
+                    الخدمات الأساسية وتطوير البنية التحتية في مجالات
+                    الصحة والتعليم ومياه الشرب والصرف الصحي.
+                 </p>
+
+                 <button id="btnالتالي_حياة"onclick="showNextSection()">التالي</button>
+
+                 <button id="btnاغلاق_حياة"onclick="document.getElementById('hayah').close()">إغلاق</button>
+
+                </dialog>
+
+                <dialog id="hayah_2">
+
+                 <h2 id="ماذا_قدمت_؟_3">ماذا قدمت؟</h2>
+
+                 <p>
+                     نفذت المبادرة مشروعات لتطوير البنية التحتية في القرى،
+                     شملت توصيل مياه الشرب والغاز الطبيعي، وتطوير شبكات
+                     الصرف الصحي والطرق، وإنشاء وتطوير المدارس والوحدات
+                     الصحية، لتحسين الخدمات المقدمة لسكان الريف.
+                 </p>
+
+                 <button id="btnالسابق_حياة"onclick="showPreviousSection()">السابق</button>
+
+                 <button id="btnاغلاق2_حياة"onclick="document.getElementById('hayah_2').close()">إغلاق</button>
+
+                 <button id="btnالتالي2_حياة"onclick="showNextSection()">التالي</button>
+
+                </dialog>
+
+                <dialog id="hayah_3">
+
+                   <h2 id="الأثر_3">الأثر</h2>
+
+                   <p>
+                        استهدفت المرحلة الأولى من مبادرة حياة كريمة تطوير
+                        1477 قرية في 20 محافظة، من خلال نحو 23 ألف مشروع،
+                        ليستفيد منها حوالي 18 مليون مواطن، وفقًا لبيانات
+                        وزارة التخطيط بنهاية عام 2024.
+                   </p>
+
+                   <button id="btnالسابق3_حياة"onclick="showPreviousSection()">السابق</button>
+
+                   <button id="btnاغلاق3_حياة"onclick="document.getElementById('hayah_3').close()">إغلاق</button>
+
+                </dialog>
+
+        </section> 
+            
+          <section id="timeline" hidden>
+
+    <h2>الخط الزمني</h2>
+
+    <div class="cards-container">
         
-    </body>
+        <input type="radio" name="selectedCard" id="select1">
+        <label for="select1">
+        <div class="card" id="card1">
+            <div class="card-content">
+                <h2>2014</h2>
+                <h3>المشروع القومي للطرق</h3>
+                <p>استهدف تطوير شبكة الطرق والكباري وإنشاء طرق جديدة لربط المحافظات وتسهيل حركة المواطنين والبضائع</p>
+            </div>
+        </div>
+        </label>
+
+        <input type="radio" name="selectedCard" id="select2">
+        <label for="select2">
+        <div class="card" id="card2">
+            <div class="card-content">
+                <h2>2016</h2>
+                <h3>العاصمة الإدارية الجديدة</h3>
+                <p>مشروع عمراني جديد يهدف إلى إنشاء مركز إداري وحضاري حديث، وتوفير بنية تحتية وخدمات متطورة</p>
+            </div>
+        </div>
+        </label>
+
+        <input type="radio" name="selectedCard" id="select3">
+        <label for="select3">
+        <div class="card" id="card3">
+            <div class="card-content">
+                <h2>2018</h2>
+                <h3>حقل ظهر للغاز الطبيعي</h3>
+                <p>أحد أكبر اكتشافات الغاز الطبيعي في البحر المتوسط، وبدأ الإنتاج منه في ديسمبر 2017، وافتُتح رسميًا في يناير 2018</p>
+            </div>
+        </div>
+        </label>
+
+        <input type="radio" name="selectedCard" id="select4">
+        <label for="select4">
+        <div class="card" id="card4">
+            <div class="card-content">
+                <h2>2022</h2>
+                <h3>التحول الرقمي</h3>
+                <p>التوسع في تقديم الخدمات الحكومية إلكترونيا لتسهيل حصول المواطنين على الخدمات وتوفير الوقت والجهد</p>
+            </div>
+        </div>
+        </label>
+
+        <input type="radio" name="selectedCard" id="select5">
+        <label for="select5">
+        <div class="card" id="card5">
+            <div class="card-content">
+                <h2>2024</h2>
+                <h3>مبادرة حياة كريمة</h3>
+                <p>مبادرة تهدف إلى تحسين مستوى المعيشة في القرى المصرية من خلال تطوير البنية التحتية والخدمات الصحية والتعليمية</p>
+            </div>
+        </div>
+        </label>
+
+    </div>
+
+</section> 
+
+    </main> 
+
+    <footer> 
+
+        <p>حقوق النشر &copy; 2026</p>
+
+    </footer>
+
+    <canvas id="myChart"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
